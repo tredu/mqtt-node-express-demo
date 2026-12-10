@@ -7,8 +7,11 @@ const mqtt = require('mqtt');
 const app = express();
 const port = 3000;
 
-// MQTT broker URL (replace with your broker address if needed)
-const mqttUrl = 'http://localhost:1883' //'mqtt://test.mosquitto.org';
+// MQTT broker URL (replace local/online broker address)
+const mqttUrl = 'http://localhost:1883'
+// const mqttUrl = 'mqtt://test.mosquitto.org'
+// const mqttUrl = 'mqtt://raspi.local:1883'
+
 const topic = 'anything/something' // 'test/topic';
 
 // Connect to MQTT broker

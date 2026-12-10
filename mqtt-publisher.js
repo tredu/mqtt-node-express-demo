@@ -1,7 +1,9 @@
 const mqtt = require('mqtt');
 
-// Connect to the local broker
+// Connect to the local/online broker
 const client = mqtt.connect('mqtt://localhost:1883');
+// const client = mqtt.connect('mqtt://test.mosquitto.org');
+// const client = mqtt.connect('mqtt://raspi.local:1883');
 
 client.on('connect', () => {
   console.log('Connected to MQTT broker');
